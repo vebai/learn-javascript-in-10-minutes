@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Explorer</title>
+  <style>
+    .out-of-stock {
+      color: grey;
+      text-decoration: line-through;
+    }
+  </style>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <h1 id="title">Product Explorer</h1>
+  <form id="search-form">
+    <label for="search">Search products</label>
+    <input id="search" type="text" placeholder="Search products">
+    <button type="submit">Search</button>
+  </form>
+  <ul id="products"></ul>
+</body>
+</html>

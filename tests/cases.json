@@ -1,0 +1,1150 @@
+[
+  {
+    "id": 0,
+    "prerequisites": [],
+    "expected": [
+      "Hello, JavaScript!",
+      "My first program works."
+    ]
+  },
+  {
+    "id": 2,
+    "prerequisites": [],
+    "expected": [
+      "Product Explorer is ready",
+      "My first program works."
+    ]
+  },
+  {
+    "id": 9,
+    "prerequisites": [],
+    "expected": [
+      "Welcome to Product Explorer",
+      "Featured product: Notebook",
+      "Ready"
+    ]
+  },
+  {
+    "id": 12,
+    "prerequisites": [],
+    "expected": [
+      "Product data loaded"
+    ]
+  },
+  {
+    "id": 26,
+    "prerequisites": [],
+    "expected": [
+      "Notebook",
+      "5",
+      "true"
+    ]
+  },
+  {
+    "id": 31,
+    "prerequisites": [],
+    "expected": [
+      "string",
+      "number",
+      "boolean"
+    ]
+  },
+  {
+    "id": 33,
+    "prerequisites": [],
+    "expected": [
+      "string",
+      "number",
+      "boolean"
+    ]
+  },
+  {
+    "id": 35,
+    "prerequisites": [],
+    "expected": [
+      "undefined"
+    ]
+  },
+  {
+    "id": 38,
+    "prerequisites": [],
+    "expected": [
+      "Notebook: £5"
+    ]
+  },
+  {
+    "id": 40,
+    "prerequisites": [],
+    "expected": [
+      "Notebook: £5",
+      "In stock: true"
+    ]
+  },
+  {
+    "id": 42,
+    "prerequisites": [],
+    "expected": [
+      "Notebook: £6",
+      "In stock: true"
+    ]
+  },
+  {
+    "id": 46,
+    "prerequisites": [],
+    "expected": [
+      "15"
+    ]
+  },
+  {
+    "id": 48,
+    "prerequisites": [],
+    "expected": [
+      "11",
+      "21"
+    ]
+  },
+  {
+    "id": 50,
+    "prerequisites": [],
+    "expected": [
+      "7"
+    ]
+  },
+  {
+    "id": 52,
+    "prerequisites": [],
+    "expected": [
+      "52"
+    ]
+  },
+  {
+    "id": 54,
+    "prerequisites": [],
+    "expected": [
+      "52"
+    ]
+  },
+  {
+    "id": 56,
+    "prerequisites": [],
+    "expected": [
+      "3"
+    ]
+  },
+  {
+    "id": 58,
+    "prerequisites": [],
+    "expected": [
+      "15"
+    ]
+  },
+  {
+    "id": 60,
+    "prerequisites": [],
+    "expected": [
+      "NaN"
+    ]
+  },
+  {
+    "id": 62,
+    "prerequisites": [],
+    "expected": [
+      "true"
+    ]
+  },
+  {
+    "id": 64,
+    "prerequisites": [],
+    "expected": [
+      "15"
+    ]
+  },
+  {
+    "id": 66,
+    "prerequisites": [],
+    "expected": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "id": 68,
+    "prerequisites": [],
+    "expected": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "id": 70,
+    "prerequisites": [],
+    "expected": [
+      "true"
+    ]
+  },
+  {
+    "id": 72,
+    "prerequisites": [],
+    "expected": [
+      "true"
+    ]
+  },
+  {
+    "id": 77,
+    "prerequisites": [],
+    "expected": [
+      "No discount"
+    ]
+  },
+  {
+    "id": 79,
+    "prerequisites": [],
+    "expected": [
+      "Small discount applies"
+    ]
+  },
+  {
+    "id": 81,
+    "prerequisites": [],
+    "expected": [
+      "Final price: £72"
+    ]
+  },
+  {
+    "id": 89,
+    "prerequisites": [],
+    "expected": [
+      "Price is zero or missing"
+    ]
+  },
+  {
+    "id": 96,
+    "prerequisites": [],
+    "expected": [
+      "Price: £15. No discount."
+    ]
+  },
+  {
+    "id": 104,
+    "prerequisites": [],
+    "expected": [
+      "4.5",
+      "7.2",
+      "10.8"
+    ]
+  },
+  {
+    "id": 109,
+    "prerequisites": [],
+    "expected": [
+      "Iteration 0",
+      "Iteration 1",
+      "Iteration 2"
+    ]
+  },
+  {
+    "id": 111,
+    "prerequisites": [],
+    "expected": [
+      "4.5",
+      "7.2",
+      "10.8"
+    ]
+  },
+  {
+    "id": 113,
+    "prerequisites": [],
+    "expected": [
+      "Selling one item. Stock remaining: 2",
+      "Selling one item. Stock remaining: 1",
+      "Selling one item. Stock remaining: 0"
+    ]
+  },
+  {
+    "id": 117,
+    "prerequisites": [
+      116
+    ],
+    "expected": [
+      "4.5",
+      "7.2",
+      "10.8"
+    ]
+  },
+  {
+    "id": 120,
+    "prerequisites": [],
+    "expected": [
+      "8"
+    ]
+  },
+  {
+    "id": 123,
+    "prerequisites": [
+      122
+    ],
+    "expected": [
+      "11"
+    ]
+  },
+  {
+    "id": 125,
+    "prerequisites": [],
+    "expected": [
+      "9"
+    ]
+  },
+  {
+    "id": 127,
+    "prerequisites": [],
+    "expected": [
+      "9"
+    ]
+  },
+  {
+    "id": 129,
+    "prerequisites": [],
+    "expected": [
+      "9"
+    ]
+  },
+  {
+    "id": 131,
+    "prerequisites": [],
+    "expected": [
+      "Original: £5 → Discounted: £4.5",
+      "Original: £8 → Discounted: £7.2",
+      "Original: £12 → Discounted: £10.8"
+    ]
+  },
+  {
+    "id": 133,
+    "prerequisites": [],
+    "expected": [
+      "4.50"
+    ]
+  },
+  {
+    "id": 135,
+    "prerequisites": [],
+    "expected": [
+      "0.30000000000000004"
+    ]
+  },
+  {
+    "id": 137,
+    "prerequisites": [],
+    "expected": [
+      "£4.50"
+    ]
+  },
+  {
+    "id": 139,
+    "prerequisites": [],
+    "expected": [
+      "30",
+      "NaN"
+    ]
+  },
+  {
+    "id": 141,
+    "prerequisites": [],
+    "expected": [
+      "35"
+    ]
+  },
+  {
+    "id": 145,
+    "prerequisites": [],
+    "expected": [
+      "Product Explorer",
+      "Product Explorer"
+    ]
+  },
+  {
+    "id": 149,
+    "prerequisites": [],
+    "expected": [
+      "Product Explorer",
+      "5",
+      "In stock",
+      "Product Explorer",
+      "5"
+    ]
+  },
+  {
+    "id": 153,
+    "prerequisites": [],
+    "expected": [
+      "5",
+      "5"
+    ]
+  },
+  {
+    "id": 157,
+    "prerequisites": [],
+    "expected": [
+      "Hello, Alice"
+    ]
+  },
+  {
+    "id": 159,
+    "prerequisites": [],
+    "expected": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": 161,
+    "prerequisites": [
+      159
+    ],
+    "expected": [
+      "1",
+      "2",
+      "1"
+    ]
+  },
+  {
+    "id": 163,
+    "prerequisites": [],
+    "expected": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": 165,
+    "prerequisites": [
+      163
+    ],
+    "expected": [
+      "1",
+      "2"
+    ]
+  },
+  {
+    "id": 167,
+    "prerequisites": [],
+    "expected": [
+      "Product: 1",
+      "Product: 2",
+      "Order: 1",
+      "Product: 3",
+      "Order: 2"
+    ]
+  },
+  {
+    "id": 171,
+    "prerequisites": [],
+    "expected": [
+      "72",
+      "0.1"
+    ]
+  },
+  {
+    "id": 174,
+    "prerequisites": [],
+    "expected": [
+      "[\"Notebook\", \"Pen\", \"Ruler\"]"
+    ]
+  },
+  {
+    "id": 176,
+    "prerequisites": [
+      174
+    ],
+    "expected": [
+      "Notebook",
+      "Pen",
+      "Ruler"
+    ]
+  },
+  {
+    "id": 178,
+    "prerequisites": [
+      174
+    ],
+    "expected": [
+      "3"
+    ]
+  },
+  {
+    "id": 180,
+    "prerequisites": [
+      174
+    ],
+    "expected": [
+      "undefined"
+    ]
+  },
+  {
+    "id": 182,
+    "prerequisites": [],
+    "expected": [
+      "[\"Notebook\", \"Pencil\", \"Ruler\"]"
+    ]
+  },
+  {
+    "id": 184,
+    "prerequisites": [],
+    "expected": [
+      "[\"Notebook\", \"Pen\", \"Ruler\"]"
+    ]
+  },
+  {
+    "id": 186,
+    "prerequisites": [],
+    "expected": [
+      "{ id: 1, name: \"Notebook\", price: 5, inStock: true }"
+    ]
+  },
+  {
+    "id": 188,
+    "prerequisites": [
+      186
+    ],
+    "expected": [
+      "Notebook",
+      "5"
+    ]
+  },
+  {
+    "id": 190,
+    "prerequisites": [
+      186
+    ],
+    "expected": [
+      "Notebook",
+      "5"
+    ]
+  },
+  {
+    "id": 192,
+    "prerequisites": [
+      186
+    ],
+    "expected": [
+      "Notebook"
+    ]
+  },
+  {
+    "id": 194,
+    "prerequisites": [
+      186
+    ],
+    "expected": [
+      "6"
+    ]
+  },
+  {
+    "id": 196,
+    "prerequisites": [],
+    "expected": [
+      "3",
+      "Notebook",
+      "2",
+      "false"
+    ]
+  },
+  {
+    "id": 198,
+    "prerequisites": [],
+    "expected": [
+      "5",
+      "6"
+    ]
+  },
+  {
+    "id": 200,
+    "prerequisites": [],
+    "expected": [
+      "6",
+      "6"
+    ]
+  },
+  {
+    "id": 202,
+    "prerequisites": [],
+    "expected": [
+      "6"
+    ]
+  },
+  {
+    "id": 204,
+    "prerequisites": [],
+    "expected": [
+      "5",
+      "6"
+    ]
+  },
+  {
+    "id": 206,
+    "prerequisites": [],
+    "expected": [
+      "200",
+      "200"
+    ]
+  },
+  {
+    "id": 208,
+    "prerequisites": [],
+    "expected": [
+      "Notebook",
+      "5"
+    ]
+  },
+  {
+    "id": 210,
+    "prerequisites": [],
+    "expected": [
+      "Notebook",
+      "5"
+    ]
+  },
+  {
+    "id": 212,
+    "prerequisites": [],
+    "expected": [
+      "Shared reference — productA.price: 6",
+      "Shallow copy — productA.price: 6",
+      "Shallow copy — productC.price: 7",
+      "Nested — productA.details.pages: 200",
+      "Nested — productC.details.pages: 200"
+    ]
+  },
+  {
+    "id": 215,
+    "prerequisites": [],
+    "expected": [
+      "10",
+      "10"
+    ]
+  },
+  {
+    "id": 217,
+    "prerequisites": [],
+    "expected": [
+      "5",
+      "10"
+    ]
+  },
+  {
+    "id": 219,
+    "prerequisites": [],
+    "expected": [
+      "Notebook",
+      "Pen",
+      "Ruler"
+    ]
+  },
+  {
+    "id": 221,
+    "prerequisites": [
+      219
+    ],
+    "expected": [
+      "Notebook",
+      "Pen",
+      "Ruler"
+    ]
+  },
+  {
+    "id": 223,
+    "prerequisites": [],
+    "expected": [
+      "Notebook — £5",
+      "Pen — £2",
+      "Ruler — £3"
+    ]
+  },
+  {
+    "id": 225,
+    "prerequisites": [
+      223
+    ],
+    "expected": [
+      "Notebook — £5",
+      "Pen — £2",
+      "Ruler — £3"
+    ]
+  },
+  {
+    "id": 227,
+    "prerequisites": [
+      223
+    ],
+    "expected": [
+      "Notebook",
+      "Pen",
+      "Ruler",
+      "undefined"
+    ]
+  },
+  {
+    "id": 229,
+    "prerequisites": [],
+    "expected": [
+      "[\"Notebook — £5\", \"Pen — £2\", \"Ruler — £3\"]"
+    ]
+  },
+  {
+    "id": 231,
+    "prerequisites": [
+      229
+    ],
+    "expected": [
+      "[\"Notebook — £5\", \"Pen — £2\", \"Ruler — £3\"]"
+    ]
+  },
+  {
+    "id": 233,
+    "prerequisites": [
+      229
+    ],
+    "expected": [
+      "[\"Notebook — £5\", \"Pen — £2\", \"Ruler — £3\"]"
+    ]
+  },
+  {
+    "id": 235,
+    "prerequisites": [],
+    "expected": [
+      "[{ id: 1, name: \"Notebook\", price: 5, inStock: true }, { id: 2, name: \"Pen\", price: 2, inStock: true }]"
+    ]
+  },
+  {
+    "id": 237,
+    "prerequisites": [
+      235
+    ],
+    "expected": [
+      "[{ id: 2, name: \"Pen\", price: 2, inStock: true }, { id: 3, name: \"Ruler\", price: 3, inStock: false }]"
+    ]
+  },
+  {
+    "id": 239,
+    "prerequisites": [
+      235
+    ],
+    "expected": [
+      "[{ id: 2, name: \"Pen\", price: 2, inStock: true }]"
+    ]
+  },
+  {
+    "id": 241,
+    "prerequisites": [
+      235
+    ],
+    "expected": [
+      "[]",
+      "0"
+    ]
+  },
+  {
+    "id": 243,
+    "prerequisites": [],
+    "expected": [
+      "{ id: 2, name: \"Pen\", price: 2, inStock: true }"
+    ]
+  },
+  {
+    "id": 245,
+    "prerequisites": [
+      243
+    ],
+    "expected": [
+      "undefined"
+    ]
+  },
+  {
+    "id": 249,
+    "prerequisites": [
+      243
+    ],
+    "expected": [
+      "Product not found"
+    ]
+  },
+  {
+    "id": 251,
+    "prerequisites": [
+      243,
+      249
+    ],
+    "expected": [
+      "Product not found"
+    ]
+  },
+  {
+    "id": 253,
+    "prerequisites": [],
+    "expected": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "id": 255,
+    "prerequisites": [],
+    "expected": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "id": 257,
+    "prerequisites": [
+      253
+    ],
+    "expected": [
+      "[\"Notebook\", \"Pen\"]"
+    ]
+  },
+  {
+    "id": 259,
+    "prerequisites": [
+      253
+    ],
+    "expected": [
+      "[\"Pen\", \"Ruler\", \"Notebook\"]"
+    ]
+  },
+  {
+    "id": 261,
+    "prerequisites": [
+      253,
+      259
+    ],
+    "expected": [
+      "[\"Notebook\", \"Pen\", \"Ruler\"]"
+    ]
+  },
+  {
+    "id": 263,
+    "prerequisites": [],
+    "expected": [
+      "10"
+    ]
+  },
+  {
+    "id": 265,
+    "prerequisites": [
+      263
+    ],
+    "expected": [
+      "10"
+    ]
+  },
+  {
+    "id": 267,
+    "prerequisites": [],
+    "expected": [
+      "[undefined, undefined, undefined]"
+    ]
+  },
+  {
+    "id": 269,
+    "prerequisites": [
+      267
+    ],
+    "expected": [
+      "[\"Notebook — £5\", \"Pen — £2\", \"Ruler — £3\"]"
+    ]
+  },
+  {
+    "id": 287,
+    "prerequisites": [],
+    "expected": [
+      "Start",
+      "Loading products",
+      "Done"
+    ]
+  },
+  {
+    "id": 292,
+    "prerequisites": [],
+    "expected": [
+      "Start",
+      "End",
+      "Timer finished"
+    ],
+    "wait": 1100
+  },
+  {
+    "id": 294,
+    "prerequisites": [],
+    "expected": [
+      "Start",
+      "End",
+      "Two seconds later"
+    ],
+    "wait": 2100
+  },
+  {
+    "id": 297,
+    "prerequisites": [],
+    "expected": [
+      "Loaded"
+    ],
+    "wait": 10
+  },
+  {
+    "id": 299,
+    "prerequisites": [],
+    "expected": [
+      "Start",
+      "End",
+      "Promise",
+      "Timer"
+    ],
+    "wait": 20
+  },
+  {
+    "id": 301,
+    "prerequisites": [],
+    "expected": [
+      "Before",
+      "After",
+      "Loaded"
+    ],
+    "wait": 10
+  },
+  {
+    "id": 305,
+    "prerequisites": [],
+    "expected": [
+      "Caught: Something went wrong"
+    ],
+    "wait": 10
+  },
+  {
+    "id": 308,
+    "prerequisites": [],
+    "expected": [
+      "undefined"
+    ],
+    "wait": 20
+  },
+  {
+    "id": 310,
+    "prerequisites": [],
+    "expected": [
+      "Loaded"
+    ],
+    "wait": 20
+  },
+  {
+    "id": 313,
+    "prerequisites": [],
+    "expected": [
+      "Notebook"
+    ]
+  },
+  {
+    "id": 4,
+    "prerequisites": [],
+    "expected": [
+      "Hello, JavaScript!"
+    ]
+  },
+  {
+    "id": 7,
+    "prerequisites": [],
+    "expected": [
+      "Hello, JavaScript!"
+    ]
+  },
+  {
+    "id": 11,
+    "prerequisites": [],
+    "expected": [
+      "Product: Notebook",
+      "Price: £5",
+      "In stock: true"
+    ]
+  },
+  {
+    "id": 15,
+    "prerequisites": [],
+    "expected": [
+      "Ready",
+      "Welcome to Product Explorer",
+      "Featured product: Notebook"
+    ]
+  },
+  {
+    "id": 75,
+    "prerequisites": [],
+    "expected": [
+      "Discount applies"
+    ]
+  },
+  {
+    "id": 76,
+    "prerequisites": [],
+    "expected": []
+  },
+  {
+    "id": 85,
+    "prerequisites": [],
+    "expected": [
+      "This string is truthy"
+    ]
+  },
+  {
+    "id": 86,
+    "prerequisites": [],
+    "expected": []
+  },
+  {
+    "id": 87,
+    "prerequisites": [],
+    "expected": [
+      "Product name is set"
+    ]
+  },
+  {
+    "id": 88,
+    "prerequisites": [],
+    "expected": [
+      "Product name is set"
+    ]
+  },
+  {
+    "id": 91,
+    "prerequisites": [],
+    "expected": [
+      "Price is set"
+    ]
+  },
+  {
+    "id": 92,
+    "prerequisites": [],
+    "expected": [
+      "Promotion applies"
+    ]
+  },
+  {
+    "id": 93,
+    "prerequisites": [],
+    "expected": [
+      "Discount available"
+    ]
+  },
+  {
+    "id": 94,
+    "prerequisites": [],
+    "expected": [
+      "Out of stock"
+    ]
+  },
+  {
+    "id": 95,
+    "prerequisites": [],
+    "expected": [
+      "Premium promotion applies"
+    ]
+  },
+  {
+    "id": 103,
+    "prerequisites": [],
+    "expected": [
+      "52"
+    ]
+  },
+  {
+    "id": 147,
+    "prerequisites": [],
+    "expected": [
+      "2"
+    ]
+  },
+  {
+    "id": 148,
+    "prerequisites": [],
+    "expected": [
+      "0.1"
+    ]
+  },
+  {
+    "id": 154,
+    "prerequisites": [],
+    "expected": [
+      "5"
+    ]
+  },
+  {
+    "id": 296,
+    "prerequisites": [],
+    "expected": [
+      "Hello",
+      "Done"
+    ]
+  },
+  {
+    "id": 291,
+    "prerequisites": [],
+    "expected": [
+      "This runs later"
+    ],
+    "wait": 1100
+  },
+  {
+    "id": 5,
+    "prerequisites": [],
+    "expected": [],
+    "error": "SyntaxError"
+  },
+  {
+    "id": 8,
+    "prerequisites": [],
+    "expected": [],
+    "error": "SyntaxError"
+  },
+  {
+    "id": 29,
+    "prerequisites": [],
+    "expected": [],
+    "error": "TypeError"
+  },
+  {
+    "id": 45,
+    "prerequisites": [],
+    "expected": [],
+    "error": "TypeError"
+  },
+  {
+    "id": 143,
+    "prerequisites": [],
+    "expected": [
+      "5"
+    ],
+    "error": "ReferenceError"
+  },
+  {
+    "id": 151,
+    "prerequisites": [],
+    "expected": [],
+    "error": "ReferenceError"
+  },
+  {
+    "id": 169,
+    "prerequisites": [],
+    "expected": [
+      "72"
+    ],
+    "error": "ReferenceError"
+  },
+  {
+    "id": 247,
+    "prerequisites": [
+      243
+    ],
+    "expected": [],
+    "error": "TypeError"
+  }
+]
