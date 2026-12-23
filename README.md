@@ -25,6 +25,17 @@ The practical learning cycle is **Understand → Write → Run → Observe → M
 
 A desktop browser and internet access are enough for the browser-based examples. No framework, package installation, cloud account or paid service is required for the learning path. Use a separate practice page or playground rather than pasting arbitrary scripts into a page containing personal data.
 
+## Where commands run
+
+| Exercise | Recommended environment |
+|---|---|
+| Quick Start and Chapters 1–7, 9 | Browser playground/Console in a separate practice context; optional local Node.js for standalone listings |
+| Chapter 8 | Browser rendering the local HTML and linked JavaScript or a multi-file playground |
+| Chapter 10 | Browser using an HTTP-backed playground or local loopback HTTP server serving HTML, JS and JSON |
+| Automated tests | Local terminal from the repository root (Node.js 22 or 24) |
+
+For terminal examples, start at the repository root; skip a directory-change command if you are already there. Lines beginning with `#` explain commands; in Windows Command Prompt type only the actual command lines. Use a practice page and don't bypass browser console paste protection. Downloaded ZIP folders may have a `-main` suffix; use the actual extracted path.
+
 ## Getting started
 
 **Option 1 — Browser first.** Open [LiveCodes](https://livecodes.io/?template=javascript) or [PlayCode Classic](https://playcode.io/playgrounds). Copy the relevant JavaScript listing into the JavaScript editor, run it and inspect its console. Run each independent example in a fresh context to avoid conflicting variable declarations.
@@ -34,7 +45,9 @@ Start with [Quick Start](quick-start/README.md). For Chapters 8 and 10 use HTML 
 **Option 2 — Download the files.** On GitHub choose **Code → Download ZIP**, or, if Git is installed:
 
 ```bash
+# Clone the exact book examples to your workstation.
 git clone https://github.com/vebai/learn-javascript-in-10-minutes.git
+# Enter the repository root.
 cd learn-javascript-in-10-minutes
 ```
 
@@ -90,15 +103,22 @@ learn-javascript-in-10-minutes/
 
 ## Verify your examples
 
+See [validation evidence](docs/validation.md) for the scope and limitations of observed checks.
+
 [![Example checks](https://github.com/vebai/learn-javascript-in-10-minutes/actions/workflows/test.yml/badge.svg)](https://github.com/vebai/learn-javascript-in-10-minutes/actions/workflows/test.yml)
 
 Optional: install Node.js 22 or 24, then run from the repository root:
 
 ```bash
+# Run the offline Node.js checks for language examples and Product Explorer.
 node --test tests/*.test.cjs
 ```
 
-The tests use only Node's standard library. They check selected language examples, expected errors, timers, JSON data and the final application against a temporary loopback HTTP server with simulated DOM elements. They do not change the examples or require a cloud account. Use the chapter guides for real-browser verification, especially form interaction, CSS and the developer tools exercises.
+The tests use only Node's standard library. They check selected language examples, expected errors, timers, JSON data and the final application against a temporary loopback HTTP server with simulated DOM elements. They do not change the examples or require a cloud account. The separate [real browser workflow](.github/workflows/browser-checks.yml) exercises the examples in Chromium and Firefox using optional Playwright tooling. The standard Node.js tests do not require Playwright and are not a substitute for real browser checks. Follow the chapter guides for actual form interaction, CSS and developer tools exercises.
+
+## Troubleshooting
+
+Use [the troubleshooting guide](docs/troubleshooting.md) to distinguish language errors, missing HTML elements, HTTP errors, invalid JSON and expected empty searches. The Chapter 10 guide includes step-by-step instructions to reproduce a failure and verify recovery without changing the original example.
 
 ## Continue learning
 
